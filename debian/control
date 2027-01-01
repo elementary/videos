@@ -16,8 +16,8 @@ Homepage: https://github.com/elementary/videos
 Package: io.elementary.videos
 Architecture: any
 Depends: flatpak, ${misc:Depends}
-Breaks: audience
-Replaces: audience
+Breaks: audience (<< 2.7.3~)
+Replaces: audience (<< 2.7.3~)
 Description: Video player
  A simple, modern video player.
 
