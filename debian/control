@@ -3,7 +3,6 @@ Section: video
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
-               intltool,
                libadwaita-1-dev,
                libgranite-7-dev,
                libgstreamer-plugins-base1.0-dev,
