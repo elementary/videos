@@ -51,14 +51,14 @@ io.elementary.videos (2.9.0) bionic; urgency=medium
   * Add SeekBar (#302)
   * Utils: Remove unused session manager interface (#307)
 
- -- elementary, Inc. <builds@elementary.io>  Sat, 10 Dec 2022 04:36:40 +0000
+ -- elementary <builds@elementary.io>  Sat, 10 Dec 2022 04:36:40 +0000
 
 io.elementary.videos (2.8.4) bionic; urgency=medium
 
   * Release 2.8.4 (#300)
   * Flatpak: bump to Platform 7 (#298)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 09 Jun 2022 16:58:30 +0000
+ -- elementary <builds@elementary.io>  Thu, 09 Jun 2022 16:58:30 +0000
 
 io.elementary.videos (2.8.3) bionic; urgency=medium
 
@@ -67,7 +67,7 @@ io.elementary.videos (2.8.3) bionic; urgency=medium
   * Flatpak: Add `org.freedesktop.Platform.ffmpeg-full` Extension Point
     (#285)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 10 Jan 2022 17:55:36 +0000
+ -- elementary <builds@elementary.io>  Mon, 10 Jan 2022 17:55:36 +0000
 
 io.elementary.videos (2.8.1) bionic; urgency=medium
 
@@ -80,7 +80,7 @@ io.elementary.videos (2.8.1) bionic; urgency=medium
   * Appdata: bump copyright (#280)
   * Deploy flatpak on release (#279)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 17 Dec 2021 18:36:49 +0000
+ -- elementary <builds@elementary.io>  Fri, 17 Dec 2021 18:36:49 +0000
 
 io.elementary.videos (2.8.0) bionic; urgency=medium
 
@@ -121,7 +121,7 @@ io.elementary.videos (2.8.0) bionic; urgency=medium
   * Add ARM builds (#240)
   * l10n: Correctly setup the locales (#233)
 
- -- elementary, Inc. <builds@elementary.io>  Sat, 30 Oct 2021 02:48:37 +0000
+ -- elementary <builds@elementary.io>  Sat, 30 Oct 2021 02:48:37 +0000
 
 io.elementary.videos (2.7.3) bionic; urgency=medium
 
@@ -140,7 +140,7 @@ io.elementary.videos (2.7.3) bionic; urgency=medium
   * Fix unsafe casts and other terminal warnings (#213)
   * Restore Library View functionality (#206)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 14 Jul 2021 19:11:57 +0000
+ -- elementary <builds@elementary.io>  Wed, 14 Jul 2021 19:11:57 +0000
 
 io.elementary.videos (2.7.2) bionic; urgency=medium
 
